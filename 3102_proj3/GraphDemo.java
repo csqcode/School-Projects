@@ -30,22 +30,6 @@ public class GraphDemo
 
    public static void main(String[] args) throws GraphException
    {
-    /*!SECTION
-    TODO
-        GraphDemo
-        - bfsTraverse call (case 1) - done
-        - dfsTraverse call (case 1) - done
-        - Transitive closure matrix - done, size - done, edge density - done (case 2)
-        - Print connected components (case 3) - done
-        - primMST w/ priority queue - done
-        - getComponent (use in connected components, method) - done
-        - Make sure indexing is correct with primMST and component methods
-        
-        Graph
-        - isEdge | returns boolean if edge exists between a and b - done
-        - isPath | returns boolean if path exists between a and b - done
-        - countEdges | returns long representing number of edges - done
- */
       if (args.length != 1)
       {
          System.out.println("Usage: GraphDemo <filename>");
